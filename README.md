@@ -1,7 +1,7 @@
-# h5-fishing-arcade|H5 捕鱼电玩城完整源码：
+# h5-fishing-arcade|H5 捕鱼完整源码|web-fishing-game
 
 浏览器打开即玩，无需下载。Cocos Creator 客户端 + Python/Node 服务端 + 运营后台 + 数据库。含三个鱼场、9种炮台、技能系统、商城充值、兑奖、VIP、签到、任务、排行榜、 好友、聊天。附完整部署文档，可与原生 App 版共用服务端。
-<h1 align="center">H5 捕鱼电玩城 · H5 Fishing Arcade</h1>
+<h1 align="center">H5 捕鱼游戏 · H5 Fishing Arcade</h1>
 
 <p align="center">
   <b>浏览器打开即玩的捕鱼游戏 · 完整源码</b><br/>
