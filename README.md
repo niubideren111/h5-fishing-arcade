@@ -46,11 +46,7 @@
 
 ## 游戏截图
 
-> 建议放 5-8 张：大厅、三个鱼场、商城、兑奖、后台
-
-| 大厅 | 鱼场 | 小游戏 |
-|---|---|---|
-| ![大厅](docs/screenshots/222222.png) | ![背包](docs/screenshots/3333.png) | ![商城](docs/screenshots/4444.png) |![兑换](docs/screenshots/5555.png) |![渔场](docs/screenshots/6666.png) |![渔场](docs/screenshots/7777.png) 
+| ![大厅](docs/screenshots/22222.png) | ![背包](docs/screenshots/3333.png) | ![商城](docs/screenshots/4444.png) |![兑换](docs/screenshots/5555.png) |![渔场](docs/screenshots/6666.png) |![渔场](docs/screenshots/7777.png) 
 |![后台](docs/screenshots/88888.png) |![后台](docs/screenshots/99999.png) 
 ---
 
@@ -178,9 +174,10 @@ H5 客户端需要改配置后**重新构建**：
 
 ## 授权与合作
 
-本仓库为**商业源码**，非开源项目。购买/授权请联系：
-- 邮箱：your@email.com
-- 微信：your_wechat
+本仓库为**商业源码**，非开源项目。授权请联系：
+TG：@fox_lovemyself
+
+邮箱：zyue02561@gmail.com
 
 仅供学习研究使用，禁止未授权商用、二次分发。
 
