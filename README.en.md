@@ -69,7 +69,7 @@ The complete commercial edition additionally contains the `client_h5/`, `server/
 
 ## License and contact
 
-This is **commercial source code, not an open-source project**. Public content is provided for personal study, technical research and project evaluation only. Commercial use, redistribution, white-label publishing or derivative commercial products require prior written permission.
+
 
 - [Commercial license](COMMERCIAL-LICENSE.md)
 - [Copyright and usage terms](LICENSE)
