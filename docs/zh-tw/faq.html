@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>常見問題 · 德州撲克源碼 | Texas Hold'em Poker Engine</title>
+  <meta name="description" content="關於德州撲克源碼倉庫的高頻問題：開源範圍與不包含的模組、能否獨立建置、支援玩法、MIT 授權與商務授權、如何用於自研平台。">
+  <meta name="keywords" content="德州撲克源碼, 德州源碼, 德州撲克服務端源碼, 德州撲克遊戲引擎, C++ 撲克引擎, 德州撲克俱樂部源碼, poker engine source code">
+  <meta name="author" content="deepseek7878">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <meta name="google-site-verification" content="rrp5Uvgzi-1-rMxUBfhV3wjlNrFqzwnqiA4e3qsOLEM">
+  <link rel="canonical" href="https://deepseek7878.github.io/texas-holdem-engine/zh-tw/faq.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://deepseek7878.github.io/texas-holdem-engine/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://deepseek7878.github.io/texas-holdem-engine/zh-tw/">
+  <link rel="alternate" hreflang="en" href="https://deepseek7878.github.io/texas-holdem-engine/en/">
+  <link rel="alternate" hreflang="x-default" href="https://deepseek7878.github.io/texas-holdem-engine/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Texas Hold'em Poker Engine">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="常見問題 · 德州撲克源碼 | Texas Hold'em Poker Engine">
+  <meta property="og:description" content="關於德州撲克源碼倉庫的高頻問題：開源範圍與不包含的模組、能否獨立建置、支援玩法、MIT 授權與商務授權、如何用於自研平台。">
+  <meta property="og:url" content="https://deepseek7878.github.io/texas-holdem-engine/zh-tw/faq.html">
+  <meta property="og:image" content="https://deepseek7878.github.io/texas-holdem-engine/assets/img/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Texas Hold'em Poker Engine 德州扑克游戏服务端源码项目">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="常見問題 · 德州撲克源碼 | Texas Hold'em Poker Engine">
+  <meta name="twitter:description" content="關於德州撲克源碼倉庫的高頻問題：開源範圍與不包含的模組、能否獨立建置、支援玩法、MIT 授權與商務授權、如何用於自研平台。">
+  <meta name="twitter:image" content="https://deepseek7878.github.io/texas-holdem-engine/assets/img/og-cover.jpg">
+  <meta name="theme-color" content="#14532d">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg?v=20261213">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png?v=20261213">
+  <link rel="stylesheet" href="../assets/css/site.css?v=20261213">
+  <!--[if lt IE 9]><link rel="stylesheet" href="../assets/css/ie-fix.css?v=20261213"><![endif]-->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Texas Hold'em Poker Engine",
+      "alternateName": "德州扑克游戏服务端源码",
+      "codeRepository": "https://github.com/deepseek7878/texas-holdem-engine",
+      "url": "https://deepseek7878.github.io/texas-holdem-engine/",
+      "description": "關於德州撲克源碼倉庫的高頻問題：開源範圍與不包含的模組、能否獨立建置、支援玩法、MIT 授權與商務授權、如何用於自研平台。",
+      "programmingLanguage": [
+        "C++",
+        "Protocol Buffers",
+        "TARS"
+      ],
+      "license": "https://github.com/deepseek7878/texas-holdem-engine/blob/main/LICENSE",
+      "author": {
+        "@type": "Organization",
+        "name": "deepseek7878",
+        "url": "https://github.com/deepseek7878"
+      },
+      "image": "https://deepseek7878.github.io/texas-holdem-engine/assets/img/og-cover.jpg",
+      "dateModified": "2026-12-13",
+      "keywords": "德州扑克源码, 德州源码, 德州扑克服务端源码, C++ 扑克引擎, TARS 游戏服务端, poker engine source code"
+    },
+    {
+      "@type": "WebSite",
+      "name": "Texas Hold'em Poker Engine",
+      "url": "https://deepseek7878.github.io/texas-holdem-engine/",
+      "inLanguage": [
+        "zh-CN",
+        "zh-Hant",
+        "en"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "deepseek7878",
+        "url": "https://github.com/deepseek7878"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "這個倉庫是德州撲克源碼嗎？包含哪些內容？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "是的。以 MIT License 開源的是德州撲克遊戲服務端（C++ / TARS 架構）的核心切片：推送服務 PushServer、使用者狀態處理 UserStateProcessor、推送與使用者狀態協議（.tars）、遊戲參數與邏輯標頭檔，以及客戶端協議與場景資源索引（client/ 目錄）。完整規則引擎、牌局狀態機與客戶端工程包含在商用授權版本中。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "這份程式碼能否直接編譯執行？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "無法獨立完成。makefile 依賴本機已安裝的 TARS 框架與 tarsproto 目錄（Comm、ConfigServer、RouterServer、DBAgentServer、HallServer、LoginServer、PushServer）。因此倉庫定位為架構與核心程式碼參考，而非一鍵執行的示範工程。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "支援哪些德州撲克玩法？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "商用版本覆蓋標準德州撲克規則流程：Pre-flop、Flop、Turn、River、Showdown，支援 Check、Bet、Call、Raise、Fold、All-in 與邊池結算，並提供 SNG、MTT 與俱樂部房間擴充結構。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "商業使用有什麼限制？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "倉庫內程式碼以 MIT License 發布，可自由用於學習、研究與二次開發。完整未加密源碼、商用部署授權、技術支援與客製開發透過 Telegram @fox_lovemyself 另行取得。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "適合用來學習什麼？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "適合研究 TARS 微服務框架下的即時遊戲服務端結構、牌桌事件推送、玩家在線狀態與斷線重連狀態管理，以及 .tars 協議定義方式。"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首頁",
+          "item": "https://deepseek7878.github.io/texas-holdem-engine/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "常見問題",
+          "item": "https://deepseek7878.github.io/texas-holdem-engine/zh-tw/faq.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+</head>
+<body>
+  <a class="visually-hidden" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="../">Texas Hold'em Poker Engine<small>德州撲克服務端 · C++ / TARS</small></a>
+      <span class="lang"><a href="../">简体中文</a><a href="./">繁體中文</a><a href="../en/">English</a></span>
+      <nav class="nav" aria-label="Main navigation">
+      <a href="../">首頁</a>
+      <a href="../features.html">功能與能力</a>
+      <a href="../architecture.html">架構與目錄</a>
+      <a href="../deployment.html">部署與建置</a>
+      <a href="../faq.html">常見問題</a>
+      </nav>
+    </div>
+  </header>
+<main id="main">
+  <div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../">首頁</a><span>/</span><span>常見問題</span></nav>
+    <section class="hero">
+      <h1>常見問題</h1>
+      <p class="lead">關於開源範圍、建置方式、授權與商務授權的高頻問題。</p>
+    </section>
+    <section>
+      <h2>全部問題<span class="en">All questions</span></h2>
+        <div class="faq-item">
+          <h3>這個倉庫是德州撲克源碼嗎？包含哪些內容？</h3>
+          <p>是的。以 MIT License 開源的是德州撲克遊戲服務端（C++ / TARS 架構）的核心切片：推送服務 PushServer、使用者狀態處理 UserStateProcessor、推送與使用者狀態協議（.tars）、遊戲參數與邏輯標頭檔，以及客戶端協議與場景資源索引（client/ 目錄）。完整規則引擎、牌局狀態機與客戶端工程包含在商用授權版本中。</p>
+        </div>
+        <div class="faq-item">
+          <h3>這份程式碼能否直接編譯執行？</h3>
+          <p>無法獨立完成。makefile 依賴本機已安裝的 TARS 框架與 tarsproto 目錄（Comm、ConfigServer、RouterServer、DBAgentServer、HallServer、LoginServer、PushServer）。因此倉庫定位為架構與核心程式碼參考，而非一鍵執行的示範工程。</p>
+        </div>
+        <div class="faq-item">
+          <h3>支援哪些德州撲克玩法？</h3>
+          <p>商用版本覆蓋標準德州撲克規則流程：Pre-flop、Flop、Turn、River、Showdown，支援 Check、Bet、Call、Raise、Fold、All-in 與邊池結算，並提供 SNG、MTT 與俱樂部房間擴充結構。</p>
+        </div>
+        <div class="faq-item">
+          <h3>商業使用有什麼限制？</h3>
+          <p>倉庫內程式碼以 MIT License 發布，可自由用於學習、研究與二次開發。完整未加密源碼、商用部署授權、技術支援與客製開發透過 Telegram @fox_lovemyself 另行取得。</p>
+        </div>
+        <div class="faq-item">
+          <h3>適合用來學習什麼？</h3>
+          <p>適合研究 TARS 微服務框架下的即時遊戲服務端結構、牌桌事件推送、玩家在線狀態與斷線重連狀態管理，以及 .tars 協議定義方式。</p>
+        </div>
+    </section>
+  </div>
+</main>  <footer class="site-foot">
+    <div class="wrap">
+      <div class="cols">
+      <div class="col third">
+        <h4>文件</h4>
+        <ul>
+          <li><a href="../features.html">功能與能力矩陣</a></li>
+          <li><a href="../architecture.html">架構與目錄結構</a></li>
+          <li><a href="../deployment.html">部署與建置</a></li>
+          <li><a href="../faq.html">常見問題</a></li>
+        </ul>
+      </div>
+      <div class="col third">
+        <h4>倉庫</h4>
+        <ul>
+          <li><a href="https://github.com/deepseek7878/texas-holdem-engine">GitHub 原始碼</a></li>
+          <li><a href="https://github.com/deepseek7878/texas-holdem-engine/issues">問題回報</a></li>
+          <li><a href="https://github.com/deepseek7878/texas-holdem-engine/blob/main/LICENSE">MIT License</a></li>
+          <li><a href="../sitemap.xml">網站地圖</a></li>
+        </ul>
+      </div>
+      <div class="col third">
+        <h4>聯絡</h4>
+        <ul>
+          <li>Telegram：<a href="https://t.me/fox_lovemyself">@fox_lovemyself</a></li>
+          <li>Email：<a href="mailto:lihongbo9414@gmail.com">lihongbo9414@gmail.com</a></li>
+          <li>商用與完整源碼授權</li>
+        </ul>
+      </div>
+      </div>
+      <div class="base">
+      <p>© 2026 deepseek7878 / texas-holdem-engine。MIT License 開源部分可自由使用；商業部署請遵守所在地區的賭博監管與未成年人保護規定。</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

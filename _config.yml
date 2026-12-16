@@ -1,0 +1,32 @@
+# Jekyll 兜底配置：仅在 GitHub Pages 仍以「分支根目录 + Jekyll」方式发布时生效。
+# 推荐做法：Settings -> Pages -> Source 改为 "GitHub Actions"，此时由
+# .github/workflows/pages.yml 直接发布 docs/ 目录（静态、零构建、秒级上线）。
+
+title: "Texas Hold'em Poker Engine"
+description: >-
+  德州扑克源码：C++ / TARS 架构的实时游戏服务端开源切片，包含 PushServer 推送服务、
+  玩家在线状态管理、.tars 协议定义与客户端协议索引，MIT License 可自由二次开发。
+author: deepseek7878
+lang: zh_CN
+url: "https://deepseek7878.github.io"
+baseurl: "/texas-holdem-engine"
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# docs/ 由 GitHub Actions 单独发布（多语言静态站），不从 Jekyll 构建，
+# 避免同一内容出现 / 与 /docs/ 两套 URL 造成重复内容。
+exclude:
+  - docs
+  - tools
+  - scripts
+  - "*.tars"
+  - "*.meta"
+  - "*.bytes"
+  - "*.cpp"
+  - "*.h"
+  - makefile
+
+# 主题样式已由 docs/assets/css/site.css 提供，根目录页面不依赖默认主题。
+theme: null

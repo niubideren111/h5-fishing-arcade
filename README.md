@@ -1,186 +1,157 @@
-# h5-fishing-arcade|H5 捕鱼完整源码|web-fishing-game
+<div align="center">
 
-浏览器打开即玩，无需下载。Cocos Creator 客户端 + Python/Node 服务端 + 运营后台 + 数据库。含三个鱼场、9种炮台、技能系统、商城、VIP、签到、任务、排行榜、 好友、聊天。附完整部署文档，可与原生 App 版共用服务端。
-<h1 align="center">H5 捕鱼游戏 · H5 Fishing Arcade</h1>
+# 德州扑克源码|Texas Hold'em Poker Engine|德州私人局|德州俱乐部源码|wpk|专业德州扑克游戏
 
-<p align="center">
-  <b>浏览器打开即玩的捕鱼游戏 · 完整源码</b><br/>
-  Cocos Creator 客户端 · Python/Node 服务端 · 运营后台 · 数据库
-</p>
+**C++ / TARS 实时游戏服务端 · 推送服务 PushServer · 玩家状态管理 · .tars 协议定义 · MIT License**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/client-Cocos%20Creator%202.4-blue" />
-  <img src="https://img.shields.io/badge/server-Python%202.7%20%2B%20Node.js-green" />
-  <img src="https://img.shields.io/badge/db-MySQL%20%2B%20Redis-orange" />
-  <img src="https://img.shields.io/badge/platform-Web%20%2F%20Mobile-lightgrey" />
-  <img src="https://img.shields.io/badge/license-Commercial-red" />
-</p>
+[在线文档站](https://deepseek7878.github.io/texas-holdem-engine/) · [功能与能力](https://deepseek7878.github.io/texas-holdem-engine/features.html) · [架构与目录](https://deepseek7878.github.io/texas-holdem-engine/architecture.html) · [部署与构建](https://deepseek7878.github.io/texas-holdem-engine/deployment.html) · [常见问题](https://deepseek7878.github.io/texas-holdem-engine/faq.html)
+
+[![GitHub stars](https://img.shields.io/github/stars/deepseek7878/texas-holdem-engine?style=for-the-badge)](https://github.com/deepseek7878/texas-holdem-engine/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/deepseek7878/texas-holdem-engine?style=for-the-badge)](https://github.com/deepseek7878/texas-holdem-engine/network/members)
+[![GitHub issues](https://img.shields.io/github/issues/deepseek7878/texas-holdem-engine?style=for-the-badge)](https://github.com/deepseek7878/texas-holdem-engine/issues)
+[![License](https://img.shields.io/github/license/deepseek7878/texas-holdem-engine?style=for-the-badge)](https://github.com/deepseek7878/texas-holdem-engine/blob/main/LICENSE)
+[![Site](https://img.shields.io/badge/site-online-16a34a?style=for-the-badge)](https://deepseek7878.github.io/texas-holdem-engine/)
+
+</div>
 
 ---
 
-## 这是什么
+德州扑克源码开源项目：使用 **C++** 实现、基于 **TARS** 微服务框架的德州扑克实时游戏服务端切片。仓库包含推送服务（`PushServer`）、玩家在线状态管理（`UserStateProcessor`）、推送与用户状态协议（`.tars`）、牌局参数与 AI 牌型编码，以及客户端协议与场景资源索引（`client/`）。
 
-一套**可直接上线运营的 H5 捕鱼游戏完整源码**。
+适合用作**自研德州扑克平台的服务端底座**、**架构参考**与**二次开发**起点。
 
-与原生 App 版最大的区别：**用户不用下载**，点开链接就能玩，手机/平板/电脑全兼容。
+> **开源范围说明（请先读）**
+> 本仓库以 MIT License 开源的是**服务端骨架、推送协议、玩家状态管理与客户端资源索引**。
+> 完整的德州扑克规则引擎（发牌、下注轮、All-in 边池结算、摊牌比牌）与完整 Unity + XLua 客户端工程包含在商业授权版本中，**开源仓库不包含这些模块**，也**不包含可直接运行的一键 Demo**。
 
-适合：
-- 想快速搭捕鱼类网页游戏的团队
-- 需要 H5 引流页/试玩版的项目
-- 学习 H5 游戏 + 服务端架构的开发者
-- 已有 App 版，想补一个 H5 入口的团队
+## 在线文档
 
----
+| 页面 | 内容 |
+| --- | --- |
+| [首页](https://deepseek7878.github.io/texas-holdem-engine/) | 项目总览、开源范围、模块速览、常见问题 |
+| [功能与能力](https://deepseek7878.github.io/texas-holdem-engine/features.html) | 开源模块逐项对照完整引擎能力 |
+| [架构与目录](https://deepseek7878.github.io/texas-holdem-engine/architecture.html) | 服务端分层、协议流向、完整目录说明 |
+| [部署与构建](https://deepseek7878.github.io/texas-holdem-engine/deployment.html) | TARS 环境要求、构建步骤、上线检查清单 |
+| [常见问题](https://deepseek7878.github.io/texas-holdem-engine/faq.html) | 开源范围、许可、二次开发与商业授权 |
 
-## 为什么选 H5
+## 核心模块
 
-| 对比 | H5 版 | 原生 App |
-|---|---|---|
-| 用户获取 | 点链接即玩 | 需下载安装 |
-| 更新 | 发布即生效 | 需重新发版 |
-| 跨平台 | 全设备兼容 | 分 Android/iOS |
-| 分享传播 | 链接可分享 | 需应用商店 |
-| 包体 | 无 | 50-100 MB |
+| 模块 | 代码位置 | 说明 |
+| --- | --- | --- |
+| 推送服务 | `PushServer.cpp` / `PushServer.h` | TARS Application 生命周期：配置热重载、在线用户清理、服务器更新、每日重置、在线用户与机器人查询 |
+| 推送服务实现 | `PushServantImp.h` | 推送消息的组装与下行分发 |
+| 玩家状态 | `UserStateProcessor.h` | 玩家状态机推进、状态校验与同步 |
+| 用户信息 | `getuserinfo.cpp` / `getuserstatue.cpp` | 用户资料与在线状态读取 |
+| 协议定义 | `PushProto.tars` `PushServant.tars` `UserStateProto.tars` | 推送与用户状态的 RPC 接口、请求与响应结构 |
+| 客户端协议 | `client/src/` `client/Proto/` | 大厅、牌桌、俱乐部、赛事、聊天、排行等协议字节与元数据 |
+| 场景与活动 | `client/Scenes/` | 签到、任务、房间动态、排行面板等场景协议索引 |
+| 游戏参数 | `gameparameter.h` | 游戏根对象与牌局参数入口 |
+| AI 牌型定义 | `nndef.h` / `nndef.cpp` / `nnlogic.h` | 牌面编码（花色、点数、大小王）与推理逻辑接口 |
+| 基础设施 | `macros.h` `LogComm.h` `openlog.cpp` `Functor.h` `OuterFactoryImp.h` | 类型转换、二进制序列化、日志、回调模板与服务工厂 |
 
----
+## 目录结构
 
-## 游戏截图
-
-| ![大厅](docs/screenshots/22222.png) | ![背包](docs/screenshots/3333.png) | ![商城](docs/screenshots/4444.png) |![兑换](docs/screenshots/5555.png) |![渔场](docs/screenshots/6666.png) |![渔场](docs/screenshots/7777.png) 
-|![后台](docs/screenshots/88888.png) |![后台](docs/screenshots/99999.png) 
----
-
-## 功能清单
-
-### 捕鱼玩法
-- 三个鱼场：**新手海滩**（1倍炮）、**深海巨兽**（30倍炮）、**幽灵船长**（300倍炮）
-- 9 种炮台皮肤，倍率 1~1000 倍自由切换
-- 技能：冰冻、锁定、自动开炮、核弹、激光
-- 鱼种：小鱼 / 中鱼 / 大鱼 / BOSS 鱼（黄金鱼、年兽）
-- 掉落：金币、钻石、卡片、水晶、道具
-- 多人同桌、实时结算、聊天、表情
-
-### 大厅系统
-- 游客登录、账号登录
-- 商城（买金币、买钻石、买道具）
-- 商城（勋章兑换话费卡、京东卡）
-- 充（多档位、首充双倍）
-- VIP 系统、贵族月卡
-- 每日签到、新手任务、每日任务
-- 排行榜（财富榜 / 经验榜 / 魅力榜）
-- 仓库、社交好友、聊天、活动中心、红包
-
-### 运营后台
-- 数据看板（在线、注册、充值、输赢）
-- 用户管理（查询、改金币/钻石、封号）
-- 充值管理（订单查询、补单）
-- 商城配置（商品上下架、价格）
-- 活动管理、公告、兑换码
-- 操作日志
-
----
-
-## 技术栈
-
-| 层 | 技术 |
-|---|---|
-| 客户端 | Cocos Creator 2.4 → Web Mobile |
-| 服务端 | Python 2.7（Twisted）+ Node.js 14~16 |
-| 数据库 | MySQL 5.7 + Redis |
-| 通信 | HTTP + WebSocket/TCP |
-| 部署 | Node / nginx + frp 外网穿透 |
-
----
-
-## 项目结构
-
-```
-├── client_h5/                H5 客户端源码（Cocos Creator 工程）
-├── server/                   服务端源码
-│   ├── trunk/                Python 游戏服务
-│   ├── util-server/          Node 工具服务
-│   └── qm2cliadmin-admin/    运营后台
-├── database/                 数据库备份（4 个库）
-├── deploy/                   部署包（已构建的 web-mobile）
-├── project/                  项目资料（产品/设计/美观）
-└── docs/                     六份部署文档
+```text
+texas-holdem-engine/
+├── PushServer.cpp / PushServer.h      # TARS 推送服务：生命周期与运维指令
+├── PushServantImp.h                  # 推送服务实现
+├── PushProto.tars                    # 推送协议定义
+├── PushServant.tars                  # 推送 Servant 接口定义
+├── UserStateProcessor.h              # 玩家状态处理与状态机
+├── UserStateProto.tars               # 用户状态协议定义
+├── getuserinfo.cpp / .h              # 用户信息查询
+├── getuserstatue.cpp / .h            # 用户状态查询
+├── gameparameter.h                   # 游戏根对象与牌局参数入口
+├── nndef.cpp / nndef.h               # AI 牌型编码（花色 / 点数 / 王）
+├── nnlogic.h                         # AI 决策逻辑接口
+├── Functor.cpp / Functor.h           # 回调对象模板
+├── macros.h                          # 类型转换、序列化与日志宏
+├── LogComm.h / openlog.cpp           # 日志输出
+├── OuterFactoryImp.h                 # 服务工厂实现
+├── makefile                          # TARS 工程构建脚本
+├── client/                           # 客户端协议、场景与 XLua 资源索引
+├── assets/Screenshots/               # 产品界面截图
+└── docs/                             # GitHub Pages 文档站
 ```
 
----
+## 构建说明
 
-## 快速开始
-
-### 1. 服务端
+本仓库定位为**架构与核心代码参考**，构建需要额外准备 TARS 框架与 tarsproto 协议目录：
 
 ```bash
-# 装 PyPy
-cd /opt && tar xjf pypy2-v7.3.0-linux64.tar.bz2 && ln -s /opt/pypy/bin/pypy /usr/local/bin/pypy
+# 1. 获取源码
+git clone https://github.com/deepseek7878/texas-holdem-engine.git
+cd texas-holdem-engine
 
-# 装依赖
-export PYTHONPATH=/opt/pypy/site-packages
-pypy -m pip install twisted pymysql redis python-dateutil msgpack ujson cffi psutil six
+# 2. 准备依赖目录（按你的环境调整路径）
+#    /usr/local/tars/cpp              -> TARS C++ 框架
+#    /home/tarsproto/XGame           -> tarsproto 协议包
+#    /usr/local/cpp_modules/wbl       -> wbl 公共库
+#    /usr/local/cpp_modules/protobuf  -> protobuf
 
-# 导入数据库
-mysql -uroot -p -e "CREATE DATABASE qmfishdb DEFAULT CHARSET utf8mb4;"
-tar xzf database/db_dump.tar.gz
-mysql -uroot -p qmfishdb < db_dump/qm2fishdb.sql
-
-# 启动 Redis
-redis-server --port 6379 --daemonize yes
-cd server/trunk/run/bin/script && bash create_redis.sh
-
-# 载入配置
-cd server/trunk && pypy config_online/json2redis.py
-
-# 启动游戏服（34 进程）
-cd run && redis-cli set 'freetime:server' "$(cat out.server.json)"
-bash bin/script/start_auto.sh
+# 3. 编译与部署
+make -f makefile
+make xgame
 ```
 
-### 2. H5 客户端
+`makefile` 会引入 `tarsproto` 下的 Comm、ConfigServer、RouterServer、DBAgentServer、HallServer、LoginServer、PushServer 等协议与服务定义；缺少这些依赖时无法完成完整链接。详见[部署与构建](https://deepseek7878.github.io/texas-holdem-engine/deployment.html)。
 
-```bash
-cd deploy/web-mobile
-node ../h5-server.js
-# 或
-npx http-server -p 8088 .
-```
+## 完整引擎（商业授权）覆盖的能力
 
-浏览器打开 `http://localhost:8088/`
+| 能力 | 完整引擎版本 |
+| --- | --- |
+| 德州扑克规则 | Pre-flop / Flop / Turn / River / Showdown 全流程，Check、Bet、Call、Raise、Fold、All-in |
+| 边池与结算 | 主池、边池、多玩家 All-in 分配与摊牌比牌 |
+| 牌型与胜率 | 15 种牌型判定、Monte Carlo 实时 Equity |
+| 牌桌与房间 | 2–10 人桌、多桌并发、私人局（好友局）与俱乐部房间 |
+| 赛事 | SNG / MTT、盲注级别递增、报名淘汰与奖励结算 |
+| 俱乐部与联盟 | 会员邀请、代理层级与运营后台 |
+| 客户端 | Unity + XLua 完整客户端、热更新与多语言 |
 
-### 3. 运营后台
+## 适用场景
 
-```bash
-cd server/qm2cliadmin-admin
-npm install && node app.js
+- 自研德州扑克平台的服务端底座
+- 德州扑克俱乐部 / 联盟 / 私人局系统的扩展点参考
+- TARS + Protobuf 实时游戏协议与联调参考
+- 德州扑克规则流程与边池结算的教学演示
+- AI 训练环境中的牌型编码与状态结构参考
+- 从 C++ 服务端骨架迁移到自有技术栈
 
-```
+## 常见问题
 
----
+**Q：这份代码可以直接编译运行吗？**
+A：不能独立构建。`makefile` 依赖本机已安装的 TARS 框架与 `tarsproto` 目录（Comm、ConfigServer、RouterServer、DBAgentServer、HallServer、LoginServer、PushServer 等），这些依赖不在本仓库内。仓库定位为架构与核心代码参考。
 
-## 改服务器地址
+**Q：为什么仓库里没有德州扑克规则引擎？**
+A：规则引擎（发牌、下注轮、边池结算、摊牌比牌）与完整客户端工程包含在商业授权版本中。开源部分提供与之配套的服务端骨架、推送协议与状态管理代码。
 
-H5 客户端需要改配置后**重新构建**：
+**Q：开源部分可以商用吗？**
+A：仓库内代码以 MIT License 发布，可自由用于学习、研究与二次开发。完整未加密源码、商业部署授权、技术支持与定制开发通过下方方式单独获取；商业部署还需自行满足所在地区对赌博、支付与未成年人保护的监管要求。
 
-| 位置 | 说明 |
-|---|---|
-| `client_h5/trunk/assets/Script/Config` | 服务器地址、网关地址 |
-| `deploy/web-mobile/src/settings.js` | 构建产物中的配置 |
+**Q：支持哪些德州扑克玩法？**
+A：商业授权版本覆盖标准德州扑克规则流程与下注动作，并提供 SNG、MTT 与俱乐部房间扩展结构。
 
-改完用 Cocos Creator 重新构建 → 覆盖 `deploy/web-mobile/`。
+**Q：适合学习什么？**
+A：TARS 微服务框架下的实时游戏服务端结构、牌桌事件推送、玩家在线状态与重连状态管理、Protobuf/.tars 协议定义方式，以及自研扑克平台的服务端分层与部署方案。
 
----
----
+## 📱 实时演示 / Live Demo / 即時示範
 
-## 联系
-
-
-TG：@fox_lovemyself
-
-邮箱：zyue02561@gmail.com
+![FCECCB0C93E7DDC2C04274DEE551FB24](https://github.com/user-attachments/assets/9885072d-c75d-4fd8-84e4-e8a65250e10d)
+![牌桌1-9人](https://github.com/user-attachments/assets/adad8858-9ed3-4554-a00a-89f900636408)
 
 
+## 联系方式
 
----
+- Telegram：[@fox_lovemyself](https://t.me/fox_lovemyself)
+- Email：<lihongbo9414@gmail.com>
 
-<p align="center">⭐ 如果这个项目对你有帮助，欢迎 Star</p>
+完整未加密源码、商业部署授权、技术支持与定制开发，请通过上述方式联系。
+
+## 许可与合规
+
+本仓库代码以 [MIT License](LICENSE) 发布。商业部署前请自行确认所在地区对赌博、支付、未成年人保护与数据合规的要求，并按当地规定添加年龄门槛与地区限制。
+
+## 相关项目
+
+- [Texas Hold'em Poker Engine 文档站](https://deepseek7878.github.io/texas-holdem-engine/)
+- 提交问题与改进建议：[Issues](https://github.com/deepseek7878/texas-holdem-engine/issues)

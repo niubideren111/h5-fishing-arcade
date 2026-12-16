@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>部署与构建 · 德州扑克源码 | Texas Hold'em Poker Engine</title>
+  <meta name="description" content="德州扑克服务端源码的本地环境要求与构建步骤：TARS 框架、tarsproto 协议目录、protobuf 与 wbl 依赖，附上线检查清单。">
+  <meta name="keywords" content="德州扑克源码, 德州源码, 德州扑克服务端源码, 德州扑克游戏引擎, C++ 扑克引擎源码, TARS 游戏服务端, 德州扑克俱乐部源码, poker engine source code">
+  <meta name="author" content="deepseek7878">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+  <meta name="google-site-verification" content="rrp5Uvgzi-1-rMxUBfhV3wjlNrFqzwnqiA4e3qsOLEM">
+  <link rel="canonical" href="https://deepseek7878.github.io/texas-holdem-engine/deployment.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://deepseek7878.github.io/texas-holdem-engine/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://deepseek7878.github.io/texas-holdem-engine/zh-tw/">
+  <link rel="alternate" hreflang="en" href="https://deepseek7878.github.io/texas-holdem-engine/en/">
+  <link rel="alternate" hreflang="x-default" href="https://deepseek7878.github.io/texas-holdem-engine/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Texas Hold'em Poker Engine">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="zh_TW">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="部署与构建 · 德州扑克源码 | Texas Hold'em Poker Engine">
+  <meta property="og:description" content="德州扑克服务端源码的本地环境要求与构建步骤：TARS 框架、tarsproto 协议目录、protobuf 与 wbl 依赖，附上线检查清单。">
+  <meta property="og:url" content="https://deepseek7878.github.io/texas-holdem-engine/deployment.html">
+  <meta property="og:image" content="https://deepseek7878.github.io/texas-holdem-engine/assets/img/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Texas Hold'em Poker Engine 德州扑克游戏服务端源码项目">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="部署与构建 · 德州扑克源码 | Texas Hold'em Poker Engine">
+  <meta name="twitter:description" content="德州扑克服务端源码的本地环境要求与构建步骤：TARS 框架、tarsproto 协议目录、protobuf 与 wbl 依赖，附上线检查清单。">
+  <meta name="twitter:image" content="https://deepseek7878.github.io/texas-holdem-engine/assets/img/og-cover.jpg">
+  <meta name="theme-color" content="#14532d">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg?v=20261213">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=20261213">
+  <link rel="stylesheet" href="assets/css/site.css?v=20261213">
+  <!--[if lt IE 9]><link rel="stylesheet" href="assets/css/ie-fix.css?v=20261213"><![endif]-->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Texas Hold'em Poker Engine",
+      "alternateName": "德州扑克游戏服务端源码",
+      "codeRepository": "https://github.com/deepseek7878/texas-holdem-engine",
+      "url": "https://deepseek7878.github.io/texas-holdem-engine/",
+      "description": "德州扑克服务端源码的本地环境要求与构建步骤：TARS 框架、tarsproto 协议目录、protobuf 与 wbl 依赖，附上线检查清单。",
+      "programmingLanguage": [
+        "C++",
+        "Protocol Buffers",
+        "TARS"
+      ],
+      "license": "https://github.com/deepseek7878/texas-holdem-engine/blob/main/LICENSE",
+      "author": {
+        "@type": "Organization",
+        "name": "deepseek7878",
+        "url": "https://github.com/deepseek7878"
+      },
+      "image": "https://deepseek7878.github.io/texas-holdem-engine/assets/img/og-cover.jpg",
+      "dateModified": "2026-12-13",
+      "keywords": "德州扑克源码, 德州源码, 德州扑克服务端源码, C++ 扑克引擎, TARS 游戏服务端, poker engine source code"
+    },
+    {
+      "@type": "WebSite",
+      "name": "Texas Hold'em Poker Engine",
+      "url": "https://deepseek7878.github.io/texas-holdem-engine/",
+      "inLanguage": [
+        "zh-CN",
+        "zh-Hant",
+        "en"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "deepseek7878",
+        "url": "https://github.com/deepseek7878"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://deepseek7878.github.io/texas-holdem-engine/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "部署与构建",
+          "item": "https://deepseek7878.github.io/texas-holdem-engine/deployment.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+</head>
+<body>
+  <a class="visually-hidden" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="./">Texas Hold'em Poker Engine<small>德州扑克游戏服务端 · C++ / TARS</small></a>
+      <span class="lang"><a href="./">简体中文</a><a href="./zh-tw/">繁體中文</a><a href="./en/">English</a></span>
+      <nav class="nav" aria-label="Main navigation">
+      <a href="./">首页</a>
+      <a href="./features.html">功能与能力</a>
+      <a href="./architecture.html">架构与目录</a>
+      <a href="./deployment.html">部署与构建</a>
+      <a href="./faq.html">常见问题</a>
+      </nav>
+    </div>
+  </header>
+<main id="main">
+  <div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="./">首页</a><span>/</span><span>部署与构建</span></nav>
+    <section class="hero">
+      <h1>部署与构建</h1>
+      <p class="lead">开源仓库定位为架构与核心代码参考，构建需要额外准备 TARS 框架、tarsproto 协议目录与 protobuf 依赖。以下步骤用于本地验证与二次开发环境搭建。</p>
+    </section>
+    <section>
+      <h2>环境要求<span class="en">Requirements</span></h2>
+      <div class="table-wrap">
+        <table class="data">
+          <thead><tr><th>依赖</th><th>说明</th><th>典型路径</th></tr></thead>
+          <tbody>
+            <tr><td>TARS C++ 框架</td><td>提供 Application 基类、tars 工具库与构建脚本</td><td>/usr/local/tars/cpp</td></tr>
+            <tr><td>tarsproto 协议包</td><td>Comm、ConfigServer、RouterServer、DBAgentAgent、HallServer、LoginServer、PushServer 等协议与服务定义</td><td>/home/tarsproto/XGame</td></tr>
+            <tr><td>wbl 公共库</td><td>日志、配置等公共组件</td><td>/usr/local/cpp_modules/wbl</td></tr>
+            <tr><td>Protobuf</td><td>.proto.bytes 协议字节的生成与解析</td><td>/usr/local/cpp_modules/protobuf</td></tr>
+            <tr><td>Linux + GCC</td><td>makefile 以 GNU make 组织，建议 CentOS / Ubuntu LTS</td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section>
+      <h2>本地验证步骤<span class="en">Local verification</span></h2>
+      <pre><code># 1. 获取源码
+git clone https://github.com/deepseek7878/texas-holdem-engine.git
+cd texas-holdem-engine
+
+# 2. 准备依赖目录（按你的环境调整路径）
+#    /usr/local/tars/cpp              -> TARS C++ 框架
+#    /home/tarsproto/XGame           -> tarsproto 协议包
+#    /usr/local/cpp_modules/wbl       -> wbl 公共库
+#    /usr/local/cpp_modules/protobuf  -> protobuf
+
+# 3. 编译（依赖齐备时）
+make -f makefile
+
+# 4. 部署到 tarsnode
+make xgame</code></pre>
+      <div class="callout warn">
+        <p><strong>说明：</strong>缺少 tarsproto 或 TARS 框架时，仓库无法完成完整链接；此时建议把代码作为架构参考进行阅读与改造，完整可构建工程通过商业授权获取。</p>
+      </div>
+    </section>
+    <section>
+      <h2>上线检查清单<span class="en">Deployment checklist</span></h2>
+      <div class="card">
+        <ul style="list-style:square inside">
+          <li>TARS 框架与 tarsproto 已就位，makefile 中的 include 路径与实际一致。</li>
+          <li>protobuf 版本与协议字节兼容，client/Proto 与 client/src 的协议可正常解析。</li>
+          <li>PushServer 的配置重载、在线用户清理与每日重置指令在目标环境验证通过。</li>
+          <li>推送通道在弱网与断线重连场景下的补偿逻辑验证通过。</li>
+          <li>日志落盘路径、滚动策略与磁盘占用监控就绪。</li>
+          <li>按所在地区要求配置年龄门槛、地区限制、支付与未成年人保护策略。</li>
+          <li>GitHub Pages 站点已更新 sitemap.xml 并在 Search Console 提交索引。</li>
+        </ul>
+      </div>
+    </section>
+    <section>
+      <h2>延伸阅读<span class="en">Next steps</span></h2>
+      <div class="cols">
+        <div class="col third"><div class="card"><h3><a href="./features.html">功能与能力矩阵</a></h3><p>开源模块与完整引擎能力的逐项对照。</p></div></div>
+        <div class="col third"><div class="card"><h3><a href="./architecture.html">架构与目录结构</a></h3><p>服务端分层、协议流向与目录说明。</p></div></div>
+        <div class="col third"><div class="card"><h3><a href="./faq.html">常见问题</a></h3><p>许可、二次开发与商业授权说明。</p></div></div>
+      </div>
+    </section>
+  </div>
+</main>  <footer class="site-foot">
+    <div class="wrap">
+      <div class="cols">
+      <div class="col third">
+        <h4>文档</h4>
+        <ul>
+          <li><a href="features.html">功能与能力矩阵</a></li>
+          <li><a href="architecture.html">架构与目录结构</a></li>
+          <li><a href="deployment.html">部署与构建</a></li>
+          <li><a href="faq.html">常见问题</a></li>
+        </ul>
+      </div>
+      <div class="col third">
+        <h4>仓库</h4>
+        <ul>
+          <li><a href="https://github.com/deepseek7878/texas-holdem-engine">GitHub 源码</a></li>
+          <li><a href="https://github.com/deepseek7878/texas-holdem-engine/issues">问题反馈</a></li>
+          <li><a href="https://github.com/deepseek7878/texas-holdem-engine/blob/main/LICENSE">MIT License</a></li>
+          <li><a href="sitemap.xml">站点地图</a></li>
+        </ul>
+      </div>
+      <div class="col third">
+        <h4>联系</h4>
+        <ul>
+          <li>Telegram：<a href="https://t.me/fox_lovemyself">@fox_lovemyself</a></li>
+          <li>Email：<a href="mailto:lihongbo9414@gmail.com">lihongbo9414@gmail.com</a></li>
+          <li>商业部署与完整源码授权</li>
+        </ul>
+      </div>
+      </div>
+      <div class="base">
+      <p>© 2026 deepseek7878 / texas-holdem-engine。MIT License 开源部分可自由使用；商业部署请遵守所在地区的赌博监管与未成年人保护规定。</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
