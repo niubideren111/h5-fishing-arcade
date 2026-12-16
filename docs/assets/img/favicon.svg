@@ -1,6 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <rect width="64" height="64" rx="14" fill="#14532d"/>
-  <path d="M32 13c-6.6 0-12 4.6-12 10.3 0 3.5 1.8 6.6 4.7 8.4-2.8 2-4.7 5-4.7 8.3 0 5.7 5.4 10 12 10s12-4.3 12-10c0-3.3-1.9-6.3-4.7-8.3 2.9-1.8 4.7-4.9 4.7-8.4C44 17.6 38.6 13 32 13z" fill="#f7fcf8"/>
-  <path d="M32 21c-3.3 0-6 2.2-6 5s2.7 5 6 5 6-2.2 6-5-2.7-5-6-5z" fill="#14532d"/>
-  <path d="M29.6 32h4.8L32 45z" fill="#14532d"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#48e6ff"/>
+      <stop offset="1" stop-color="#1554d4"/>
+    </linearGradient>
+    <linearGradient id="fish" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#c4f5ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="180" height="180" rx="42" fill="#061a2d"/>
+  <rect x="10" y="10" width="160" height="160" rx="36" fill="url(#bg)"/>
+  <path d="M43 90 L13 67 L13 113 Z" fill="url(#fish)"/>
+  <ellipse cx="101" cy="90" rx="62" ry="39" fill="url(#fish)"/>
+  <circle cx="136" cy="80" r="8" fill="#06253c"/>
+  <path d="M120 61 C130 75 130 105 120 119" fill="none" stroke="#0d7bd5" stroke-width="6" stroke-linecap="round"/>
+  <path d="M95 61 C112 65 126 75 135 90 C126 105 112 115 95 119" fill="none" stroke="#35d3f3" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+  <path d="M44 135 C65 145 115 145 136 135" fill="none" stroke="#bff6ff" stroke-width="4" stroke-linecap="round" opacity=".65"/>
 </svg>

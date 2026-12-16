@@ -1,11 +1,4 @@
 User-agent: *
 Allow: /
 
-# 站点地图（提交到 Google Search Console / Bing Webmaster Tools）
-Sitemap: https://deepseek7878.github.io/texas-holdem-engine/sitemap.xml
-
-# 允许主流搜索引擎抓取图片与视频
-User-agent: Googlebot
-Allow: /
-User-agent: Bingbot
-Allow: /
+Sitemap: https://niubideren111.github.io/h5-fishing-arcade/sitemap.xml

@@ -14,7 +14,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS = os.path.join(ROOT, "docs")
-SITE = "https://deepseek7878.github.io/texas-holdem-engine"
+SITE = "https://niubideren111.github.io/h5-fishing-arcade"
 
 errors = []
 warnings = []
@@ -55,7 +55,7 @@ def check_pages():
             canonicals.setdefault(href, []).append(rel)
             if "404" in rel:
                 errors.append(rel + ": 404 页不应有 canonical")
-        elif not canon:
+        elif not canon and os.path.basename(path) != "404.html":
             warnings.append(rel + ": 无 canonical")
         for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', html, re.S):
             try:

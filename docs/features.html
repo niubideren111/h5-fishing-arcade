@@ -4,200 +4,122 @@
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>功能与能力矩阵 · 德州扑克源码 | Texas Hold'em Poker Engine</title>
-  <meta name="description" content="德州扑克服务端源码功能对照：开源仓库真实包含的 PushServer 推送、用户状态、.tars 协议与客户端协议索引，以及完整引擎的规则、赛事与俱乐部能力。">
-  <meta name="keywords" content="德州扑克源码, 德州源码, 德州扑克服务端源码, 德州扑克游戏引擎, C++ 扑克引擎源码, TARS 游戏服务端, 德州扑克俱乐部源码, poker engine source code">
-  <meta name="author" content="deepseek7878">
-  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
-  <meta name="google-site-verification" content="rrp5Uvgzi-1-rMxUBfhV3wjlNrFqzwnqiA4e3qsOLEM">
-  <link rel="canonical" href="https://deepseek7878.github.io/texas-holdem-engine/features.html">
-  <link rel="alternate" hreflang="zh-CN" href="https://deepseek7878.github.io/texas-holdem-engine/">
-  <link rel="alternate" hreflang="zh-Hant" href="https://deepseek7878.github.io/texas-holdem-engine/zh-tw/">
-  <link rel="alternate" hreflang="en" href="https://deepseek7878.github.io/texas-holdem-engine/en/">
-  <link rel="alternate" hreflang="x-default" href="https://deepseek7878.github.io/texas-holdem-engine/">
+  <title>功能与系统 · H5 捕鱼游戏源码 | H5 Fishing Arcade</title>
+  <meta name="description" content="H5 捕鱼游戏功能清单：新手海滩、深海巨兽、幽灵船长三鱼场，9 种炮台、技能、BOSS 鱼、多人实时结算、大厅系统与运营后台。">
+  <meta name="keywords" content="H5 捕鱼游戏功能,捕鱼游戏玩法,捕鱼大厅系统,捕鱼运营后台,Cocos Creator 捕鱼">
+  <meta name="author" content="niubideren111">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <link rel="canonical" href="https://niubideren111.github.io/h5-fishing-arcade/features.html">
+
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Texas Hold'em Poker Engine">
+  <meta property="og:site_name" content="H5 Fishing Arcade">
   <meta property="og:locale" content="zh_CN">
-  <meta property="og:locale:alternate" content="zh_TW">
-  <meta property="og:locale:alternate" content="en_US">
-  <meta property="og:title" content="功能与能力矩阵 · 德州扑克源码 | Texas Hold'em Poker Engine">
-  <meta property="og:description" content="德州扑克服务端源码功能对照：开源仓库真实包含的 PushServer 推送、用户状态、.tars 协议与客户端协议索引，以及完整引擎的规则、赛事与俱乐部能力。">
-  <meta property="og:url" content="https://deepseek7878.github.io/texas-holdem-engine/features.html">
-  <meta property="og:image" content="https://deepseek7878.github.io/texas-holdem-engine/assets/img/og-cover.jpg">
+  <meta property="og:title" content="功能与系统 · H5 捕鱼游戏源码 | H5 Fishing Arcade">
+  <meta property="og:description" content="H5 捕鱼游戏功能清单：新手海滩、深海巨兽、幽灵船长三鱼场，9 种炮台、技能、BOSS 鱼、多人实时结算、大厅系统与运营后台。">
+  <meta property="og:url" content="https://niubideren111.github.io/h5-fishing-arcade/features.html">
+  <meta property="og:image" content="https://niubideren111.github.io/h5-fishing-arcade/assets/img/og-cover.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Texas Hold'em Poker Engine 德州扑克游戏服务端源码项目">
+  <meta property="og:image:alt" content="H5 Fishing Arcade 项目宣传图">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="功能与能力矩阵 · 德州扑克源码 | Texas Hold'em Poker Engine">
-  <meta name="twitter:description" content="德州扑克服务端源码功能对照：开源仓库真实包含的 PushServer 推送、用户状态、.tars 协议与客户端协议索引，以及完整引擎的规则、赛事与俱乐部能力。">
-  <meta name="twitter:image" content="https://deepseek7878.github.io/texas-holdem-engine/assets/img/og-cover.jpg">
-  <meta name="theme-color" content="#14532d">
-  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg?v=20261213">
-  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=20261213">
-  <link rel="stylesheet" href="assets/css/site.css?v=20261213">
-  <!--[if lt IE 9]><link rel="stylesheet" href="assets/css/ie-fix.css?v=20261213"><![endif]-->
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "Texas Hold'em Poker Engine",
-      "alternateName": "德州扑克游戏服务端源码",
-      "codeRepository": "https://github.com/deepseek7878/texas-holdem-engine",
-      "url": "https://deepseek7878.github.io/texas-holdem-engine/",
-      "description": "德州扑克服务端源码功能对照：开源仓库真实包含的 PushServer 推送、用户状态、.tars 协议与客户端协议索引，以及完整引擎的规则、赛事与俱乐部能力。",
-      "programmingLanguage": [
-        "C++",
-        "Protocol Buffers",
-        "TARS"
-      ],
-      "license": "https://github.com/deepseek7878/texas-holdem-engine/blob/main/LICENSE",
-      "author": {
-        "@type": "Organization",
-        "name": "deepseek7878",
-        "url": "https://github.com/deepseek7878"
-      },
-      "image": "https://deepseek7878.github.io/texas-holdem-engine/assets/img/og-cover.jpg",
-      "dateModified": "2026-12-13",
-      "keywords": "德州扑克源码, 德州源码, 德州扑克服务端源码, C++ 扑克引擎, TARS 游戏服务端, poker engine source code"
-    },
-    {
-      "@type": "WebSite",
-      "name": "Texas Hold'em Poker Engine",
-      "url": "https://deepseek7878.github.io/texas-holdem-engine/",
-      "inLanguage": [
-        "zh-CN",
-        "zh-Hant",
-        "en"
-      ],
-      "publisher": {
-        "@type": "Organization",
-        "name": "deepseek7878",
-        "url": "https://github.com/deepseek7878"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "首页",
-          "item": "https://deepseek7878.github.io/texas-holdem-engine/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "功能与能力",
-          "item": "https://deepseek7878.github.io/texas-holdem-engine/features.html"
-        }
-      ]
-    }
-  ]
-}
-  </script>
-
+  <meta name="twitter:title" content="功能与系统 · H5 捕鱼游戏源码 | H5 Fishing Arcade">
+  <meta name="twitter:description" content="H5 捕鱼游戏功能清单：新手海滩、深海巨兽、幽灵船长三鱼场，9 种炮台、技能、BOSS 鱼、多人实时结算、大厅系统与运营后台。">
+  <meta name="twitter:image" content="https://niubideren111.github.io/h5-fishing-arcade/assets/img/og-cover.jpg">
+  <meta name="theme-color" content="#0b4563">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg?v=20261216">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=20261216">
+  <link rel="stylesheet" href="assets/css/site.css?v=20261216">
+  <!--[if lt IE 9]><link rel="stylesheet" href="assets/css/ie-fix.css?v=20261216"><![endif]-->
 </head>
 <body>
-  <a class="visually-hidden" href="#main">Skip to content</a>
+  <a class="visually-hidden" href="#main">跳到正文</a>
   <header class="site-head">
     <div class="wrap">
-      <a class="brand" href="./">Texas Hold'em Poker Engine<small>德州扑克游戏服务端 · C++ / TARS</small></a>
-      <span class="lang"><a href="./">简体中文</a><a href="./zh-tw/">繁體中文</a><a href="./en/">English</a></span>
-      <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="./"><img class="brand-logo" src="assets/img/favicon.svg" alt="">H5 捕鱼游戏 · H5 Fishing Arcade<small>Cocos Creator + Python/Node | 项目文档</small></a>
+      <span class="lang"><a href="./">简体中文</a><a href="zh-tw/">繁體中文</a><a href="en/">English</a></span>
+      <nav class="nav" aria-label="主导航">
       <a href="./">首页</a>
-      <a href="./features.html">功能与能力</a>
-      <a href="./architecture.html">架构与目录</a>
-      <a href="./deployment.html">部署与构建</a>
-      <a href="./faq.html">常见问题</a>
+      <a class="active" href="features.html">功能与系统</a>
+      <a href="architecture.html">架构与目录</a>
+      <a href="deployment.html">部署指南</a>
+      <a href="faq.html">常见问题</a>
+      <a href="https://github.com/niubideren111/h5-fishing-arcade">GitHub</a>
       </nav>
     </div>
   </header>
 <main id="main">
-  <div class="wrap">
-<nav class="crumbs" aria-label="Breadcrumb"><a href="./">首页</a><span>/</span><span>功能与能力</span></nav>
-    <section class="hero">
-      <h1>功能与能力矩阵</h1>
-      <p class="lead">逐项对照开源仓库中真实存在的代码位置与完整引擎版本的能力范围，避免把未包含的模块当成已有功能。</p>
-    </section>
-    <section>
-      <h2>开源仓库包含的模块<span class="en">What ships in the MIT-licensed repository</span></h2>
-      <div class="table-wrap">
-        <table class="data">
-          <thead><tr><th>模块</th><th>代码位置</th><th>职责</th></tr></thead>
-          <tbody>
-            <tr><td>推送服务</td><td>PushServer.cpp、PushServer.h</td><td>TARS Application 生命周期、配置热重载、在线用户清理、服务器更新、每日重置、在线用户与机器人查询</td></tr>
-            <tr><td>推送服务实现</td><td>PushServantImp.h</td><td>推送事件的业务分发与下行组装</td></tr>
-            <tr><td>玩家状态</td><td>UserStateProcessor.h</td><td>玩家状态流转、状态校验与状态同步</td></tr>
-            <tr><td>用户信息</td><td>getuserinfo.cpp、getuserstatue.cpp</td><td>用户资料与在线状态的读取实现</td></tr>
-            <tr><td>协议定义</td><td>*.tars</td><td>推送与用户状态的 RPC 接口、请求与响应结构</td></tr>
-            <tr><td>客户端协议</td><td>client/src/*.proto.bytes、client/Proto/*.proto.bytes</td><td>大厅、牌桌、俱乐部、赛事、聊天、排行等协议字节与元数据</td></tr>
-            <tr><td>场景与活动</td><td>client/Scenes/*.proto.bytes</td><td>签到、任务、房间动态、排行面板等场景协议索引</td></tr>
-            <tr><td>游戏参数</td><td>gameparameter.h</td><td>牌局参数入口与游戏根对象协作</td></tr>
-            <tr><td>AI 牌型定义</td><td>nndef.h、nndef.cpp、nnlogic.h</td><td>牌面编码（花色、点数、大小王）与推理逻辑接口</td></tr>
-            <tr><td>基础设施</td><td>macros.h、LogComm.h、openlog.cpp、Functor.h、OuterFactoryImp.h</td><td>类型转换、二进制序列化、日志、回调模板与服务工厂</td></tr>
-            <tr><td>客户端素材索引</td><td>client/XLua/*.meta</td><td>Unity 场景、XLua 脚本与热更资源的工程索引</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-    <section>
-      <h2>完整引擎（商业授权）覆盖的能力<span class="en">Full engine capabilities</span></h2>
-      <div class="cols">
-        <div class="col third"><div class="card"><h3>德州扑克规则引擎</h3><p>Pre-flop、Flop、Turn、River、Showdown 全流程；Check、Bet、Call、Raise、Fold、All-in 下注动作；主池与边池分配、摊牌比牌与牌型排序。</p></div></div>
-        <div class="col third"><div class="card"><h3>牌桌与房间</h3><p>2 至 10 人牌桌、多桌并发、玩家状态与座位管理、房间号与私人局（好友局）创建。</p></div></div>
-        <div class="col third"><div class="card"><h3>胜率计算</h3><p>基于 Monte Carlo 的实时胜率与 Equity 计算，可作为 AI 训练与教学演示的参考值。</p></div></div>
-        <div class="col third"><div class="card"><h3>赛事体系</h3><p>SNG 与 MTT 赛事、盲注级别递增、报名与淘汰、赛事排行与奖励结算。</p></div></div>
-        <div class="col third"><div class="card"><h3>俱乐部与联盟</h3><p>俱乐部房间、会员邀请、代理层级与分润结构，配套运营后台。</p></div></div>
-        <div class="col third"><div class="card"><h3>客户端与多语言</h3><p>Unity + XLua 客户端、热更新机制，以及简体中文、繁體中文、English 等多语言资源。</p></div></div>
-      </div>
-      <div class="callout">
-        <p>需要上述完整模块时，可通过 <a href="https://t.me/fox_lovemyself">Telegram @fox_lovemyself</a> 或 <a href="mailto:lihongbo9414@gmail.com">lihongbo9414@gmail.com</a> 获取完整未加密源码与商业部署授权。</p>
-      </div>
-    </section>
-    <section>
-      <h2>延伸阅读<span class="en">Next steps</span></h2>
-      <div class="cols">
-        <div class="col third"><div class="card"><h3><a href="./architecture.html">架构与目录结构</a></h3><p>服务端分层、协议流向与完整目录说明。</p></div></div>
-        <div class="col third"><div class="card"><h3><a href="./deployment.html">部署与构建</a></h3><p>TARS 环境准备、构建步骤与上线检查清单。</p></div></div>
-        <div class="col third"><div class="card"><h3><a href="./faq.html">常见问题</a></h3><p>开源范围、许可、二次开发与商业授权说明。</p></div></div>
-      </div>
-    </section>
-  </div>
-</main>  <footer class="site-foot">
+<div class="wrap">
+  <p class="crumbs"><a href="./">首页</a> / 功能与系统</p>
+  <section class="hero">
+    <h1>功能与系统</h1>
+    <p class="lead">H5 Fishing Arcade 的捕鱼玩法、大厅系统与运营后台模块。以下内容对应完整商业版本。</p>
+  </section>
+  <section>
+    <h2>捕鱼玩法</h2>
+    <div class="table-wrap"><table class="data">
+      <thead><tr><th>模块</th><th>说明</th></tr></thead>
+      <tbody>
+        <tr><td><strong>鱼场</strong></td><td>新手海滩、深海巨兽、幽灵船长，面向不同炮倍和节奏。</td></tr>
+        <tr><td><strong>炮台</strong></td><td>9 种炮台皮肤，1~1000 倍率切换，支持自动开炮。</td></tr>
+        <tr><td><strong>技能</strong></td><td>冰冻、锁定、核弹、激光等技能与多人实时对战配合。</td></tr>
+        <tr><td><strong>鱼种</strong></td><td>小鱼、中鱼、大鱼、BOSS 鱼（黄金鱼、年兽），区分掉落价值与目标优先级。</td></tr>
+        <tr><td><strong>掉落</strong></td><td>金币、钻石、卡片、水晶、道具。</td></tr>
+        <tr><td><strong>多人</strong></td><td>多人同桌、实时结算、聊天和表情。</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+  <section>
+    <h2>大厅系统</h2>
+    <div class="card"><ul>
+      <li>游客登录、账号登录</li>
+      <li>商城（金币、钻石、道具）与兑换商城（勋章兑换）</li>
+      <li>充值（多档位、首充双倍）</li>
+      <li>VIP 系统、贵族月卡</li>
+      <li>每日签到、新手任务、每日任务</li>
+      <li>排行榜（财富榜、经验榜、魅力榜）</li>
+      <li>仓库、好友、聊天、活动中心与红包</li>
+    </ul></div>
+  </section>
+  <section>
+    <h2>运营后台</h2>
+    <div class="table-wrap"><table class="data">
+      <thead><tr><th>模块</th><th>能力</th></tr></thead>
+      <tbody>
+        <tr><td>数据看板</td><td>在线、注册、充值、流水等运营指标。</td></tr>
+        <tr><td>用户管理</td><td>查询、修改金币/钻石、封号。</td></tr>
+        <tr><td>订单管理</td><td>订单查询、补单。</td></tr>
+        <tr><td>商城配置</td><td>商品上下架与价格配置。</td></tr>
+        <tr><td>活动与公告</td><td>活动配置、公告、兑换码与操作日志。</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+  <section>
+    <div class="callout warn"><p><strong>仓库范围：</strong>完整玩法、服务端、运营后台和数据库属于商业版本；公开仓库提供文档、截图与部分配置/协议文件展示。</p></div>
+    <p><a class="btn" href="architecture.html">查看架构与目录</a> <a class="btn ghost" href="deployment.html">查看部署指南</a></p>
+  </section>
+</div>
+</main>
+  <footer class="site-foot">
     <div class="wrap">
       <div class="cols">
-      <div class="col third">
-        <h4>文档</h4>
-        <ul>
-          <li><a href="features.html">功能与能力矩阵</a></li>
-          <li><a href="architecture.html">架构与目录结构</a></li>
-          <li><a href="deployment.html">部署与构建</a></li>
-          <li><a href="faq.html">常见问题</a></li>
-        </ul>
+        <div class="col third">
+          <h4>文档</h4>
+          <ul><li><a href="features.html">功能与系统</a></li><li><a href="architecture.html">架构与目录</a></li><li><a href="deployment.html">部署指南</a></li><li><a href="faq.html">常见问题</a></li></ul>
+        </div>
+        <div class="col third">
+          <h4>仓库</h4>
+          <ul><li><a href="https://github.com/niubideren111/h5-fishing-arcade">GitHub 仓库</a></li><li><a href="https://github.com/niubideren111/h5-fishing-arcade/issues">问题反馈</a></li><li><a href="https://github.com/niubideren111/h5-fishing-arcade/blob/main/COMMERCIAL-LICENSE.md">商业授权</a></li><li><a href="sitemap.xml">站点地图</a></li></ul>
+        </div>
+        <div class="col third">
+          <h4>联系</h4>
+          <ul>
+            <li>Telegram：<a href="https://t.me/fox_lovemyself">@fox_lovemyself</a></li>
+            <li>Email：<a href="mailto:zyue02561@gmail.com">zyue02561@gmail.com</a></li>
+            <li>完整商业版本与定制开发</li>
+          </ul>
+        </div>
       </div>
-      <div class="col third">
-        <h4>仓库</h4>
-        <ul>
-          <li><a href="https://github.com/deepseek7878/texas-holdem-engine">GitHub 源码</a></li>
-          <li><a href="https://github.com/deepseek7878/texas-holdem-engine/issues">问题反馈</a></li>
-          <li><a href="https://github.com/deepseek7878/texas-holdem-engine/blob/main/LICENSE">MIT License</a></li>
-          <li><a href="sitemap.xml">站点地图</a></li>
-        </ul>
-      </div>
-      <div class="col third">
-        <h4>联系</h4>
-        <ul>
-          <li>Telegram：<a href="https://t.me/fox_lovemyself">@fox_lovemyself</a></li>
-          <li>Email：<a href="mailto:lihongbo9414@gmail.com">lihongbo9414@gmail.com</a></li>
-          <li>商业部署与完整源码授权</li>
-        </ul>
-      </div>
-      </div>
-      <div class="base">
-      <p>© 2026 deepseek7878 / texas-holdem-engine。MIT License 开源部分可自由使用；商业部署请遵守所在地区的赌博监管与未成年人保护规定。</p>
-      </div>
+      <div class="base"><p>© 2026 niubideren111 / h5-fishing-arcade. 商业源码，未经书面授权不得商用、复制或再分发。商业部署请遵守所在地法律法规。</p></div>
     </div>
   </footer>
 </body>
