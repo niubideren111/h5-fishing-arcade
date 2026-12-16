@@ -1,6 +1,6 @@
 <div align="center">
   <img src="docs/assets/img/hero-banner.webp" alt="H5 捕鱼游戏 ·捕鱼源码· H5 Fishing Arcade — Cocos Creator + Python/Node 服务端" width="100%">
-  <h1>H5 捕鱼游戏 · H5 Fishing Arcade</h1>
+  <h1>H5 捕鱼游戏 ·捕鱼源码· H5 Fishing Arcade</h1>
   <p><b>浏览器打开即玩的 H5 捕鱼游戏源码｜Cocos Creator 2.4 + Python / Node.js 服务端 + 运营后台 + MySQL / Redis</b></p>
   <p>
     <img src="https://img.shields.io/badge/client-Cocos%20Creator%202.4-blue?style=for-the-badge" alt="Cocos Creator 2.4">
